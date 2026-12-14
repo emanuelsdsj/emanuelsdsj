@@ -17,7 +17,7 @@
 
 ## About me
 
-Senior developer working remotely, currently at **IDid** dealing with payment security, PCI DSS compliance, fraud prevention. The kind of backend work that needs to actually work under pressure.
+Senior developer working remotely.
 
 Started with C, Java and C++, went through the full-stack route, ended up deep in backend and infrastructure. Python is home base, but I've worked with enough languages to not be religious about it.
 
